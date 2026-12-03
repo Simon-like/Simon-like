@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:6366f1,100:818cf8&height=190&section=header&text=Hi%2C%20I'm%20SimonHayek&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Engineer%20%C2%B7%20Crafting%20Clean%20%26%20Delightful%20Web%20Experiences&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:6366f1,100:818cf8&height=190&section=header&text=SimonHayek&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Engineer%20%7C%20Building%20Elegant%20Web%20Experiences&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 
 <!-- Typing SVG -->
 <a href="https://github.com/Simon-like">
@@ -42,8 +42,8 @@
 **Frontend & Frameworks**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,html,css,vue,react,nextjs,tailwind,redux,vite&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,html,css,vue,react,nextjs,tailwind,redux,vite&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Cvue%2Creact%2Cnextjs%2Ctailwind%2Credux%2Cvite&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Cvue%2Creact%2Cnextjs%2Ctailwind%2Credux%2Cvite&theme=light" />
   <img src="https://skillicons.dev/icons?i=ts,js,html,css,vue,react,nextjs,tailwind,redux,vite" alt="Frontend Tech Stack" />
 </picture>
 
@@ -52,8 +52,8 @@
 **Backend & Engineering Tools**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,webpack,git,github,vscode,figma&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,webpack,git,github,vscode,figma&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cnestjs%2Cwebpack%2Cgit%2Cgithub%2Cvscode%2Cfigma&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cnestjs%2Cwebpack%2Cgit%2Cgithub%2Cvscode%2Cfigma&theme=light" />
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,webpack,git,github,vscode,figma" alt="Backend & Tools" />
 </picture>
 
@@ -78,14 +78,22 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Simon-like&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Simon-like&show_icons=true&theme=default&hide_border=true&bg_color=00000000" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Simon-like&show_icons=true&theme=default&hide_border=true&bg_color=00000000" alt="Simon-like GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Simon-like&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Simon-like&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Simon-like&theme=default" alt="Profile Details" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Simon-like&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Simon-like&theme=default" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Simon-like&theme=default" alt="GitHub Stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Simon-like&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Simon-like&layout=compact&theme=default&hide_border=true&bg_color=00000000" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simon-like&layout=compact&theme=default&hide_border=true&bg_color=00000000" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Simon-like&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Simon-like&theme=default" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Simon-like&theme=default" alt="Repos Per Language" />
 </picture>
 
 <br />
