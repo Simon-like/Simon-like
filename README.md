@@ -12,10 +12,10 @@
 
 <!-- Playful Badges -->
 <p>
-  <img src="https://img.shields.io/badge/VALORANT-%E9%9A%8F%E6%97%B6%E5%8F%AF%E5%BC%80%E9%BB%91-FF4655?style=for-the-badge&logo=valorant&logoColor=white" alt="VALORANT" />
-  <img src="https://img.shields.io/badge/Current_Mood-%E6%83%B3%E6%89%93%E7%93%A6-0F1923?style=for-the-badge" alt="Mood" />
-  <img src="https://img.shields.io/badge/Code_Status-%E8%83%BD%E8%B7%91%E5%B0%B1%E8%A1%8C-22c55e?style=for-the-badge" alt="Code Status" />
-  <img src="https://komarev.com/ghpvc/?username=Simon-like&label=%E5%9B%B4%E8%A7%82%E4%BA%BA%E6%AC%A1&color=FF4655&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/VALORANT-Ready_To_Queue-FF4655?style=for-the-badge&logo=valorant&logoColor=white" alt="VALORANT" />
+  <img src="https://img.shields.io/badge/Mood-Wanna_Play_Val-0F1923?style=for-the-badge" alt="Mood" />
+  <img src="https://img.shields.io/badge/Code-If_It_Works_Dont_Touch-22c55e?style=for-the-badge" alt="Code Status" />
+  <img src="https://komarev.com/ghpvc/?username=Simon-like&label=Profile%20Views&color=FF4655&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
