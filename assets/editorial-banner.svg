@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="245" viewBox="0 0 800 245" role="img" aria-labelledby="title">
+  <title id="title">Simon — Front-end developer</title>
+  <rect width="800" height="245" rx="18" fill="#F8F6EE"/>
+  <text x="40" y="47" fill="#2E654C" font-family="monospace" font-size="16" letter-spacing="2">SIMON / FRONT-END DEVELOPER</text>
+  <path d="M40 63H760" stroke="#C9CEC2"/>
+  <text x="37" y="134" fill="#242821" font-family="Georgia, 'Times New Roman', serif" font-size="68">Simon</text>
+  <text x="41" y="174" fill="#242821" font-family="Georgia, 'Times New Roman', serif" font-size="27">Building tools for the web.</text>
+  <text x="41" y="210" fill="#2E654C" font-family="monospace" font-size="16" letter-spacing="1">REACT  /  TYPESCRIPT</text>
+  <g fill="none" stroke="#357055" stroke-width="1.5" transform="translate(694 146)">
+    <circle r="55"/><circle r="43"/><circle r="31"/><circle r="19"/>
+    <circle r="6" fill="#357055" stroke="none"/>
+  </g>
+</svg>
