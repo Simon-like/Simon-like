@@ -1,0 +1,182 @@
+<svg width="850" height="244" viewBox="0 0 850 244" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="850" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10151f"/>
+      <stop offset="60%" stop-color="#141a27"/>
+      <stop offset="100%" stop-color="#1d1726"/>
+    </linearGradient>
+    <linearGradient id="valBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4655"/>
+      <stop offset="100%" stop-color="#ff8a65"/>
+    </linearGradient>
+    <linearGradient id="codeBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.065"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="850" height="244" rx="18"/>
+    </clipPath>
+    <clipPath id="valClip">
+      <rect x="44" y="210" width="330" height="7" rx="3.5"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .pulse {
+      animation: pulseAnim 1.8s ease-in-out infinite;
+    }
+    .wave-hand {
+      transform-origin: 368px 104px;
+      animation: waveAnim 2.4s ease-in-out infinite;
+    }
+    .spin-slow {
+      transform-origin: 705px 106px;
+      animation: spinCW 22s linear infinite;
+    }
+    .spin-rev {
+      transform-origin: 705px 106px;
+      animation: spinCCW 14s linear infinite;
+    }
+    .float-a {
+      animation: floatA 3.6s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatB 4.2s ease-in-out infinite;
+    }
+    .float-c {
+      animation: floatA 3.9s ease-in-out infinite 0.8s;
+    }
+    .shimmer-bar {
+      animation: shimmerMove 2.4s linear infinite;
+    }
+    .low-blink {
+      animation: lowBlink 1.3s ease-in-out infinite;
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.8); }
+    }
+    @keyframes waveAnim {
+      0%, 60%, 100% { transform: rotate(0deg); }
+      10% { transform: rotate(16deg); }
+      20% { transform: rotate(-10deg); }
+      30% { transform: rotate(14deg); }
+      40% { transform: rotate(-6deg); }
+      50% { transform: rotate(8deg); }
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(6px); }
+    }
+    @keyframes shimmerMove {
+      0% { transform: translateX(-80px); }
+      100% { transform: translateX(380px); }
+    }
+    @keyframes lowBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <!-- Base -->
+    <rect width="850" height="244" fill="url(#bg)"/>
+    <rect width="850" height="244" fill="url(#dots)"/>
+
+    <!-- Soft ambient glow -->
+    <circle cx="710" cy="95" r="140" fill="#ff4655" opacity="0.11"/>
+    <circle cx="110" cy="210" r="120" fill="#38bdf8" opacity="0.07"/>
+
+    <!-- Top Live Pill -->
+    <g transform="translate(44, 30)">
+      <rect width="230" height="28" rx="14" fill="#ff4655" fill-opacity="0.13" stroke="#ff4655" stroke-opacity="0.38"/>
+      <circle class="pulse" cx="16" cy="14" r="4" fill="#ff4655" style="transform-origin: 16px 14px;"/>
+      <text x="29" y="18.5" fill="#fecdd3" font-size="12" font-weight="600" class="sans">摸鱼中 · 随时可以开一把瓦</text>
+    </g>
+
+    <!-- Main Headline -->
+    <text x="44" y="112" fill="#f8fafc" font-size="46" font-weight="800" class="sans" letter-spacing="-0.5">Hi, I'm Simon</text>
+    <text class="wave-hand" x="352" y="110" font-size="38">👋</text>
+
+    <!-- Real-human Subtitle -->
+    <text x="44" y="148" fill="#cbd5e1" font-size="15.5" font-weight="500" class="sans">写点顺手的小工具，顺便在瓦里练练人体描边 🎯</text>
+
+    <!-- Right-side Animated Crosshair (Subtle Background) -->
+    <g opacity="0.85">
+      <circle class="spin-slow" cx="705" cy="106" r="64" stroke="#ff4655" stroke-width="1.3" stroke-dasharray="10 8 3 8" stroke-opacity="0.45"/>
+      <circle class="spin-rev" cx="705" cy="106" r="42" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="18 12" stroke-opacity="0.38"/>
+      <line x1="705" y1="68" x2="705" y2="86" stroke="#ff4655" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+      <line x1="705" y1="126" x2="705" y2="144" stroke="#ff4655" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+      <line x1="667" y1="106" x2="685" y2="106" stroke="#ff4655" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+      <line x1="725" y1="106" x2="743" y2="106" stroke="#ff4655" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+      <circle class="pulse" cx="705" cy="106" r="3.5" fill="#ff4655" style="transform-origin: 705px 106px;"/>
+    </g>
+
+    <!-- Floating Playful Stickers -->
+    <g class="float-a">
+      <g transform="translate(566, 46) rotate(-4)">
+        <rect width="108" height="30" rx="15" fill="#ff4655" fill-opacity="0.92"/>
+        <text x="17" y="19.5" fill="#ffffff" font-size="12" font-weight="800" class="mono" letter-spacing="0.8">VALORANT</text>
+      </g>
+    </g>
+
+    <g class="float-b">
+      <g transform="translate(716, 56) rotate(4)">
+        <rect width="88" height="28" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-opacity="0.65"/>
+        <text x="16" y="18.5" fill="#fde68a" font-size="12" font-weight="600" class="sans">早点下班</text>
+      </g>
+    </g>
+
+    <g class="float-c">
+      <g transform="translate(588, 128) rotate(3)">
+        <rect width="88" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6"/>
+        <text x="16" y="18.5" fill="#bae6fd" font-size="12" font-weight="600" class="sans">能跑就行</text>
+      </g>
+    </g>
+
+    <!-- Divider -->
+    <line x1="44" y1="178" x2="806" y2="178" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <!-- Bottom Dual Energy Bars -->
+    <!-- Left: VALORANT Urge -->
+    <text x="44" y="200" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">打瓦冲动</text>
+    <text x="348" y="200" fill="#ff6b78" font-size="11.5" font-weight="700" class="mono">99%</text>
+    <rect x="44" y="210" width="336" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="44" y="210" width="330" height="7" rx="3.5" fill="url(#valBar)"/>
+    <g clip-path="url(#valClip)">
+      <rect class="shimmer-bar" x="44" y="210" width="70" height="7" fill="url(#shimmer)"/>
+    </g>
+
+    <!-- Right: Coding Battery -->
+    <text x="470" y="200" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">干活电量</text>
+    <text x="742" y="200" fill="#fbbf24" font-size="11.5" font-weight="700" class="mono low-blink">12% LOW</text>
+    <rect x="470" y="210" width="336" height="7" rx="3.5" fill="#1e293b"/>
+    <rect class="low-blink" x="470" y="210" width="44" height="7" rx="3.5" fill="url(#codeBar)"/>
+  </g>
+</svg>
